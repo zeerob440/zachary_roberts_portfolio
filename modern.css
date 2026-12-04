@@ -57,7 +57,7 @@ h1 {
 }
 .modern_about {
     /*FIXME: add more professional image to this class.*/
-    background-image: url("images/modern_avatar_256.jpg");
+    background-image: url("images/mod_avatar_256.png");
     /*background-size: 410px 410px;*/
     background-repeat: no-repeat;
     background-position: center;
